@@ -46,10 +46,10 @@ const SITE_DATA = {
   // top of the page. Keep "time" in the format "3:00 PM EST" (or EDT).
   // EST/EDT both mean Eastern Time; daylight saving is applied from the date.
   upcomingSession: {
-    date: "December 2nd, 2026",
+    date: "December 16th, 2026",
     time: "3:00 PM EST",
-    topic: "Signal Integrity fundamentals and advanced applications",
-    presenter: "Steve Blasko"
+    topic: "Product portfolio updates and roadmaps (including Sentry HD and PHD3",
+    presenter: "Kyle Klinger"
   },
 
   // ---- Session Archive (past sessions with recordings/slides) ----
@@ -108,13 +108,21 @@ const SITE_DATA = {
       recordingUrl: "https://amphenolfci.sharepoint.com/:v:/s/CBS-SharePoint-Site/IQDAB6vAIR_MT7RI_Ul4LMEIASyim2sYUi-5N3euTEwBz1M?e=jHpwGH",
       slidesLabel: "Manufacturing and Factory Fundamentals",
       slidesUrl: "https://amphenolfci.sharepoint.com/:p:/s/CBS-SharePoint-Site/IQBCY5ObCiuySYZJ48PV8XyyAUsXIh7bEXXsktAV3Smo2Oc?e=ejq4N7"
+    },
+    {
+      date: "December 2nd, 2026",
+      topic: "Signal Integrity fundamentals and advanced applications",
+      presenter: "Steve Blasko",
+      recordingLabel: "CBS Engineering Unplugged- Signal Integrity fundamentals and advanced applications.mp4",
+      recordingUrl: "https://amphenolfci.sharepoint.com/:v:/s/CBS-SharePoint-Site/IQA1DA8edmd0Tbmui3nyJ3iDATd4vFiNEguA17e9sAijJSU?e=XYJAOy",
+      slidesLabel: "Signal Integrity fundamentals and advanced applications",
+      slidesUrl: "https://amphenolfci.sharepoint.com/:u:/s/CBS-SharePoint-Site/IQB7D_rYTc5zQbTxEGjQRKgdAei6nAzWfrV3BnlbCg4ghJ8?e=bhxtBp"
     }
   ],
 
   // ---- Proposed Upcoming Topics and Speakers ----
   // (may change based on speaker availability)
   proposedTopics: [
-    { presenter: "Steve Blasko", topic: "Signal Integrity fundamentals and advanced applications", date: "12/02/26" },
     { presenter: "Kyle Klinger", topic: "Product portfolio updates and roadmaps (including Sentry HD and PHD3)", date: "12/16/26" },
     { presenter: "Janet Wazeter", topic: "Introduction to HR and key APH resources", date: "01/13/27" },
     { presenter: "David Bush", topic: "Introduction to Momentum", date: "01/27/27" },
